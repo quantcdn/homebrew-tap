@@ -1,14 +1,14 @@
 cask "quantcode-desktop-dev" do
-  version "0.0.0-dev.20261119.gec9442e"
+  version "0.0.0-dev.20261202.gf35f907"
 
   on_arm do
-    url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261119.gec9442e/quantcode-desktop-dev-mac-arm64.dmg"
-    sha256 "6d7c5a6fa77e50b275ebfe5a510547ba9945b4b8301c5635e98fb8eb091e6c41"
+    url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261202.gf35f907/quantcode-desktop-dev-mac-arm64.dmg"
+    sha256 "1bcd65219c89156111370972df2d7ddd028d5781333002c08f5d48a8029702bb"
   end
 
   on_intel do
-    url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261119.gec9442e/quantcode-desktop-dev-mac-x64.dmg"
-    sha256 "b47c3b124182dce7c0e6b2a8f07330ef33e560eeeda33b77c0c8b9a31e6e4ae6"
+    url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261202.gf35f907/quantcode-desktop-dev-mac-x64.dmg"
+    sha256 "89d20cd11a8e2bfd393aae3f9364ece3b42aca0f10bba45629130e7ad3e21b2d"
   end
 
   name "QuantCode Dev"
