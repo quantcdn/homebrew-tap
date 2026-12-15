@@ -1,28 +1,28 @@
 class QuantcodeDev < Formula
   desc "AI coding assistant for Australian Government developers (dev channel)"
   homepage "https://code.quantcdn.io"
-  version "0.0.0-dev.20261214.ga62054d"
+  version "0.0.0-dev.20261215.gb0c9af5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261214.ga62054d/quantcode-dev-darwin-arm64.zip"
-      sha256 "e23593fac8d34c001e1ccebf4590a905b29d14f489b513209f359115a50d607b"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261215.gb0c9af5/quantcode-dev-darwin-arm64.zip"
+      sha256 "2413fb8d8c4d625c3c15d4b04e5764c46e138149f68cade0d5b3488931be3de4"
     end
     on_intel do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261214.ga62054d/quantcode-dev-darwin-x64.zip"
-      sha256 "4504f1c2631c91077ad1ef4c13255a7e5d87e80268ab69692469f1638700a7c4"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261215.gb0c9af5/quantcode-dev-darwin-x64.zip"
+      sha256 "c17c26aaa8c8e853be5c38c013dc3b67495306306821a5597a4d30fb5a1dd886"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261214.ga62054d/quantcode-dev-linux-arm64.tar.gz"
-      sha256 "4a22dd93ab213984af502f5e532f6feb2a5b659f78335deb1e40e556df26c578"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261215.gb0c9af5/quantcode-dev-linux-arm64.tar.gz"
+      sha256 "00806e693a26b743f3704debb299f26878b96d52f10978ab2f4d16f0bfe36a5e"
     end
     on_intel do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261214.ga62054d/quantcode-dev-linux-x64.tar.gz"
-      sha256 "4c372e4a92286c38cf5a64bc5382f68ff9510661e2a10289460172977353c65c"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261215.gb0c9af5/quantcode-dev-linux-x64.tar.gz"
+      sha256 "cd639e3f5592a3cd798169fb9d11b29edd6311b301b89551b622d214887bf001"
     end
   end
 
