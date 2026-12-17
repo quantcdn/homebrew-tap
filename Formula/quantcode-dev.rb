@@ -1,28 +1,28 @@
 class QuantcodeDev < Formula
   desc "AI coding assistant for Australian Government developers (dev channel)"
   homepage "https://code.quantcdn.io"
-  version "0.0.0-dev.20261216.gcf10e75"
+  version "0.0.0-dev.20261217.g29944d3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261216.gcf10e75/quantcode-dev-darwin-arm64.zip"
-      sha256 "49ba78e510b7a756337eae3918c3f121133a0cf93accc5b9db4e7bf61b098138"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261217.g29944d3/quantcode-dev-darwin-arm64.zip"
+      sha256 "83cf982246915d0741a7a2a41fee6dbd30db896c4b71b4d3bcb9248f814f68a7"
     end
     on_intel do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261216.gcf10e75/quantcode-dev-darwin-x64.zip"
-      sha256 "00f9e3910ff83b3f7835e396423556d7ad70ad5fe9c73c8524d87690e23e3ba6"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261217.g29944d3/quantcode-dev-darwin-x64.zip"
+      sha256 "686cac922c293f295ecfeeb34b07697af32194956e4367cae917758447b11215"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261216.gcf10e75/quantcode-dev-linux-arm64.tar.gz"
-      sha256 "fa465664967c3eedcc03a6fe5e296698fca955d835221482c4734fda9b1a30cc"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261217.g29944d3/quantcode-dev-linux-arm64.tar.gz"
+      sha256 "d1c89eb386710c2f557288da6ca8d8053c29ed94fe3fa80727571329507a79d2"
     end
     on_intel do
-      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261216.gcf10e75/quantcode-dev-linux-x64.tar.gz"
-      sha256 "57ee6041122b30f116d78ae2112f0d1ce90a6e26a80da6c8fd4892cb82d73a64"
+      url "https://github.com/quantcdn/quantcode-releases/releases/download/dev-20261217.g29944d3/quantcode-dev-linux-x64.tar.gz"
+      sha256 "a549017200e3975be6a200f132f9842dc1a295d442f65e4a10f00011092b385a"
     end
   end
 
